@@ -1,24 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+
+import Login from './Components/Login';
+import Profile from './Components/Profile';
+import UserContextProvider from './context/UserContextProvider';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <UserContextProvider>
+      <div className="min-h-screen bg-gray-100">
+        <h1 className="text-4xl font-bold text-center pt-10">React App</h1>
+
+        <Login />
+        <Profile />
+      </div>
+    </UserContextProvider>
   );
 }
 
